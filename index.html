@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sepenggal Sumut - Panduan Wisata Lokal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sepenggal Sumut </h1>
+    <p>Panduan wisata lokal: alam, budaya, dan kuliner terbaik di Sumut.</p>
+    <a href="#destinasi" class="btn">Lihat Destinasi</a>
+  </header>
+
+  <main>
+    <section id="tentang">
+  <h2>Tentang Sepenggal Sumut</h2>
+  <p>
+    Medan bukan sekadar kota transit. Ia adalah sepenggal Sumatera Utara yang paling hidup — tempat aroma Soto Kesawan bercampur dengan wangi durian Ucok, suara azan dari Masjid Raya bersahutan dengan lonceng dari Graha Maria, dan bangunan tua Kesawan masih berdiri gagah di antara gedung modern.
+  </p>
+  <p style="margin-top: 12px;">
+    Dari kota ini, kamu hanya butuh 2 jam untuk menghirup udara dingin Berastagi, dan 4 jam untuk menatap birunya Danau Toba dari atas Bukit Holbung. Setiap sudutnya menyimpan cerita — tentang Kesultanan Deli, saudagar Tjong A Fie, hingga warung legendaris yang antriannya tak pernah sepi sejak tahun 1970-an.
+  </p>
+  <p style="margin-top: 12px;">
+    Website ini merangkum <b>12 destinasi terbaik</b> dalam 3 kategori: <b>Alam, Budaya, dan Kuliner.</b> Bukan sekadar daftar tempat, tapi sepenggal kisah yang wajib kamu rasakan sendiri.
+  </p>
+</section>
+
+    <section id="destinasi">
+      <h2>Berapa Destinasi Sumut Wajib Coba</h2>
+      <p class="sub">Klik tombol di bawah untuk filter:</p>
+
+      <div class="filter">
+        <button class="filter-btn active" data-filter="semua">Semua</button>
+        <button class="filter-btn" data-filter="alam">Alam</button>
+        <button class="filter-btn" data-filter="budaya">Budaya</button>
+        <button class="filter-btn" data-filter="kuliner">Kuliner</button>
+      </div>
+
+      <div class="grid" id="listDestinasi">
+
+        <article class="card" data-kategori="budaya">
+         <img src="assets/Istana Maimun.jpg" alt="Istana Maimun">
+          <div class="card-body">
+            <span class="badge">Budaya</span>
+            <h3>Istana Maimun</h3>
+            <p class="lokasi">📍 Jl. Brigjend Katamso, Medan</p>
+            <p>Istana Kesultanan Deli yang dibangun tahun 1888. Arsitekturnya campuran Melayu, India, dan Eropa. Wajib sewa baju adat Melayu buat foto!</p>
+            <p class="harga">HTM: Rp 10.000</p>
+          </div>
+        </article>
+
+        <article class="card" data-kategori="alam">
+          <img src="assets/Danau Toba.jpg" alt="Danau Toba">
+          <div class="card-body">
+            <span class="badge">Alam</span>
+            <h3>Danau Toba</h3>
+            <p class="lokasi">📍 Kab. Samosir, 4 Jam dari Medan</p>
+            <p>Danau vulkanik terbesar di dunia. Airnya jernih, udaranya sejuk, dan ada Pulau Samosir di tengahnya. Cocok buat healing.</p>
+            <p class="harga">HTM: Gratis / Rp 15.000</p>
+          </div>
+        </article>
+
+        <article class="card" data-kategori="kuliner">
+          <img src="assets/Mie Aceh titi bobrok.jpg" alt="Mie Aceh Titi Bobrok">
+          <div class="card-body">
+            <span class="badge">Kuliner</span>
+            <h3>Mie Aceh Titi Bobrok</h3>
+            <p class="lokasi">📍 Jl. Setia Budi, Medan</p>
+            <p>Legenda kuliner Medan sejak 1970-an. Mie Aceh pedas gurih dengan seafood segar. Antriannya panjang tapi worth it banget.</p>
+            <p class="harga">Harga: Rp 25.000 - Rp 40.000</p>
+          </div>
+        </article>
+
+        <article class="card" data-kategori="budaya">
+         <img src="assets/masjid raya al mashun.jpg" alt="Masjid Raya Al-Mashun">
+          <div class="card-body">
+            <span class="badge">Budaya</span>
+            <h3>Masjid Raya Al-Mashun</h3>
+            <p class="lokasi">📍 Jl. Sisingamangaraja, Medan</p>
+            <p>Masjid bersejarah dengan kubah hitam yang ikonik. Dibangun tahun 1906, arsitekturnya mirip masjid di Maroko dan Spanyol.</p>
+            <p class="harga">HTM: Gratis</p>
+          </div>
+        </article>
+
+        <article class="card" data-kategori="alam">
+          <img src="assets/gundaling.jpg" alt="Bukit Gundaling Berastagi">
+          <div class="card-body">
+            <span class="badge">Alam</span>
+            <h3>Bukit Gundaling Berastagi</h3>
+            <p class="lokasi">📍 Berastagi, Karo - 2 Jam dari Medan</p>
+            <p>Lihat Gunung Sinabung dan Sibayak dari ketinggian. Udara dingin, banyak jagung bakar dan stroberi segar di sekitarnya.</p>
+            <p class="harga">HTM: Rp 10.000</p>
+          </div>
+        </article>
+
+        <article class="card" data-kategori="kuliner">
+          <img src="assets/Ucok Durian.jpg" alt="Ucok Durian">
+          <div class="card-body">
+            <span class="badge">Kuliner</span>
+            <h3>Ucok Durian</h3>
+            <p class="lokasi">📍 Jl. KH. Wahid Hasyim, Medan</p>
+            <p>Surga durian Medan! Duriannya manis, legit, dan bergaransi. Kalau dapat yang gak enak, bisa ditukar. Buka sampai tengah malam.</p>
+            <p class="harga">Harga: Rp 50.000 - Rp 100.000</p>
+          </div>
+        </article>
+
+        <article class="card" data-kategori="budaya">
+          <img src="assets/Tjong-A-Fie-Mansion.jpg" alt="Tjong-A-Fie-Mansion">
+          <div class="card-body">
+            <span class="badge">Budaya</span>
+            <h3>Tjong A Fie Mansion</h3>
+            <p class="lokasi">📍 Jl. Ahmad Yani, Kesawan, Medan</p>
+            <p>Rumah saudagar Tionghoa legendaris tahun 1895. Interiornya masih asli, campuran Tionghoa, Melayu, dan Eropa. Spot foto paling estetik di Kesawan!</p>
+            <p class="harga">HTM: Rp 35.000</p>
+          </div>
+        </article>
+
+<article class="card" data-kategori="budaya">
+  <img src="assets/Graha maria valangkani.jpg" alt="Graha Maria Valangkani">
+  <div class="card-body">
+    <span class="badge">Budaya</span>
+    <h3>Graha Maria Annai Velangkanni</h3>
+    <p class="lokasi">📍 Jl. Sakura, Tanjung Selamat, Medan</p>
+    <p>Gereja Katolik yang bentuknya mirip kuil Hindu India, unik banget! Menara 7 lantainya jadi ikon toleransi di Medan.</p>
+    <p class="harga">HTM: Gratis</p>
+  </div>
+</article>
+
+<article class="card" data-kategori="alam">
+  <img src="assets/air terjun sipiso piso.jpeg" alt="Air Terjun Sipiso-piso">
+  <div class="card-body">
+    <span class="badge">Alam</span>
+    <h3>Air Terjun Sipiso-piso</h3>
+    <p class="lokasi">📍 Tongging, Karo - 2,5 Jam dari Medan</p>
+    <p>Air terjun setinggi 120 meter di pinggir Danau Toba. Pemandangannya juara, tapi siap-siap kaki pegal naik 1.000 anak tangga.</p>
+    <p class="harga">HTM: Rp 10.000</p>
+  </div>
+</article>
+
+<article class="card" data-kategori="alam">
+  <img src="assets/holbung,samosir.JPG" alt="Bukit Holbong Samosir">
+  <div class="card-body">
+    <span class="badge">Alam</span>
+    <h3>Bukit Holbung Samosir</h3>
+    <p class="lokasi">📍 Dolok Raja, Samosir</p>
+    <p>Bukit Teletubbies-nya Sumatera Utara. Rumput hijau sejauh mata memandang + view Danau Toba. Cocok buat camping dan foto prewedding.</p>
+    <p class="harga">HTM: Rp 10.000</p>
+  </div>
+</article>
+
+<article class="card" data-kategori="kuliner">
+  <img src="assets/Soto-Kesawan.jpg" alt="Soto Kesawan">
+  <div class="card-body">
+    <span class="badge">Kuliner</span>
+    <h3>Soto Kesawan</h3>
+    <p class="lokasi">📍 Jl. Ahmad Yani, Kesawan, Medan</p>
+    <p>Soto Medan yang kuahnya kental santan, gurihnya beda. Paling enak dimakan pakai perkedel + kerupuk. Sarapan terenak di Medan!</p>
+    <p class="harga">Harga: Rp 20.000 - Rp 35.000</p>
+  </div>
+</article>
+
+<article class="card" data-kategori="kuliner">
+  <img src="assets/martabak-piring-murni.jpg" alt="Martabak Piring Murni">
+  <div class="card-body">
+    <span class="badge">Kuliner</span>
+    <h3>Martabak Piring Murni</h3>
+    <p class="lokasi">📍 Jl. Zainul Arifin, Medan</p>
+    <p>Martabak tipis garing yang dimasak pakai piring seng, bukan teflon. Isian coklat keju-nya lumer banget. Antrinya selalu rame.</p>
+    <p class="harga">Harga: Rp 15.000 - Rp 30.000</p>
+  </div>
+</article>
+
+      </div>
+      <p id="pesanKosong" style="display:none; text-align:center;">Tidak ada destinasi di kategori ini.</p>
+    </section>
+
+    <section id="tips">
+      <h2>Tips Buat Kamu</h2>
+      <ul>
+        <li>Bawa uang cash, banyak tempat wisata belum terima QRIS.</li>
+        <li>Datang pagi ke Istana Maimun biar gak panas dan sepi.</li>
+        <li>Kalau ke Danau Toba, sewa mobil aja lebih hemat kalau rame-rame.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dibuat oleh Imelda Floren Br Bangun - Tugas Komputasi Awan | Jelajah Medan © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
